@@ -155,6 +155,9 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Hyperbrowser](https://github.com/hyperbrowserai/mcp)** - [Hyperbrowser](https://www.hyperbrowser.ai/) is the next-generation platform empowering AI agents and enabling effortless, scalable browser automation.
 - **[IBM wxflows](https://github.com/IBM/wxflows/tree/main/examples/mcp/javascript)** - Tool platform by IBM to build, test and deploy tools for any data source
 - **[ForeverVM](https://github.com/jamsocket/forevervm/tree/main/javascript/mcp-server)** - Run Python in a code sandbox.
+- **[ImpulseCompute](https://github.com/ImpulseHosting/impulse-compute-cli)** - Official [ImpulseCompute](https://impulsecompute.io/mcp) Firecracker microVM hosting and AI code sandbox MCP server (`https://mcp.impulsecompute.io/mcp`).
+- **[ImpulseMail](https://github.com/ImpulseHosting/impulsemail-mcp)** - Official 55-tool [ImpulseMail](https://impulsemail.io/mcp) transactional email, DMARC, Hosted MTA-STS, and deliverability MCP server (OAuth 2.1 + `stdio`).
+- **[ImpulseWatch](https://github.com/ImpulseHosting/impulsewatch-mcp)** - Official 42-tool [ImpulseWatch](https://impulsewatch.io/mcp) uptime monitoring, SRE incident diagnosis, Zero-PII database observability, and status pages MCP server (OAuth 2.1 + `stdio`).
 - **[Inbox Zero](https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server)** - AI personal assistant for email [Inbox Zero](https://www.getinboxzero.com)
 - **[Inkeep](https://github.com/inkeep/mcp-server-python)** - RAG Search over your content powered by [Inkeep](https://inkeep.com)
 - **[InstantDB](https://github.com/instantdb/instant/tree/main/client/packages/mcp)** - Create, manage, and update applications on InstantDB, the modern Firebase.
